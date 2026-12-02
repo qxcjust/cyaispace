@@ -1,8 +1,8 @@
 {
-  "version": "0.2.0.112",
-  "url": "https://www.cyaispace.tech/emc_env/EMC-ENV-TestBench-Setup-0.2.0.112.exe",
-  "size": 46437353,
-  "sha256": "d3065dde326439bab1b7ab17ad690a63a10edeb577388948ab98376db5f4c9e8",
-  "notes": "修复 DLT 同步落盘：切页不停写、录制流水账抗溢出（真机 800 条/秒不丢）、写盘失败自动续写；音源开关改真表格按状态切换。含 Win7 专用兼容包构建器（主线不受影响）。",
-  "published": "2026-11-25"
+  "version": "0.2.0.161",
+  "url": "https://www.cyaispace.tech/emc_env/EMC-ENV-TestBench-Setup-0.2.0.161.exe",
+  "size": 46574152,
+  "sha256": "88e6290d8b27dd3b2d1e81ecd79078c91599fb2577382885d9195b49fcd5eef7",
+  "notes": "修复Audio分析卡死与崩溃：监测态GIL占用160%降到14%以下、停止时pcap句柄并发close原生崩溃、触发后离线分析6~13秒降到约2秒；内存按路封顶",
+  "published": "2026-12-02"
 }
