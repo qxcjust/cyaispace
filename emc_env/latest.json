@@ -1,8 +1,8 @@
 {
-  "version": "0.2.0.161",
-  "url": "https://www.cyaispace.tech/emc_env/EMC-ENV-TestBench-Setup-0.2.0.161.exe",
-  "size": 46574152,
-  "sha256": "88e6290d8b27dd3b2d1e81ecd79078c91599fb2577382885d9195b49fcd5eef7",
-  "notes": "修复Audio分析卡死与崩溃：监测态GIL占用160%降到14%以下、停止时pcap句柄并发close原生崩溃、触发后离线分析6~13秒降到约2秒；内存按路封顶",
-  "published": "2026-12-02"
+  "version": "0.2.0.166",
+  "url": "https://www.cyaispace.tech/emc_env/EMC-ENV-TestBench-Setup-0.2.0.166.exe",
+  "size": 46605159,
+  "sha256": "5d231abbf197d90d47990c7578cd214d2ca766dd240361cddff63c5573d02efc",
+  "notes": "IVI压测默认负载对齐客户口径(CPU/GPU90、NPU50/50、DRAM80)；压测参数执行中只读且切页保留；移除MIC录音通路与整机下电；IVI 6路NTC温度换算(AN0-4/AN7显示摄氏度)；本端HTTP连接卫生优化",
+  "published": "2026-12-04"
 }
